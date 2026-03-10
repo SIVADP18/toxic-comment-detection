@@ -16,4 +16,4 @@ Online platforms often contain toxic comments including:
 
 Example:
 
-Input:
+Input:u are a stupid
