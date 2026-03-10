@@ -1,0 +1,6 @@
+streamlit
+detoxify
+torch
+transformers
+textblob
+langdetect
